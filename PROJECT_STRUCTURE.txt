@@ -1,0 +1,18 @@
+Max_AI_Weather_Workable_Final/
+├── backend/
+│   ├── main.py
+│   └── services/
+│       ├── weather_service.py
+│       ├── ai_service.py
+│       └── analysis_service.py
+├── frontend/
+│   ├── app.py
+│   └── assets/
+│       └── style.css
+├── requirements.txt
+├── install_requirements.bat
+├── START_PROJECT.bat
+├── START_BACKEND.bat
+├── START_FRONTEND.bat
+├── README.md
+└── PROJECT_STRUCTURE.txt
